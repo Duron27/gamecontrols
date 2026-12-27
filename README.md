@@ -6,7 +6,21 @@ It knows no game and no paths; the app gives it both.
 
 ## Use
 
-Add `implementation(projects.gamecontrols)`, then:
+```kotlin
+// settings.gradle.kts
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven("https://jitpack.io")
+    }
+}
+
+// build.gradle.kts, in commonMain's dependencies or an Android app's
+implementation("com.github.Duron27.gamecontrols:gamecontrols:0.1.0")
+```
+
+Versions are this repository's tags. Android needs minSdk 26 and compileSdk 37. Then:
 
 ```kotlin
 // once, e.g. in Application.onCreate
